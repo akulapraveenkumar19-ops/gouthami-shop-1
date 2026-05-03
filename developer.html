@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Developer - Praveen Yadav</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2ECC71;
+            --primary-dark: #27AE60;
+            --secondary-color: #ffffff;
+            --text-color: #333333;
+            --text-light: #666666;
+            --bg-light: #f9fbf9;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: var(--secondary-color);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 20px;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: var(--primary-dark);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            color: var(--primary-color);
+            transform: translateX(-5px);
+        }
+
+        main {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .profile-card {
+            background: var(--secondary-color);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+        }
+
+        .profile-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            height: 120px;
+        }
+
+        .profile-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--secondary-color);
+            margin: -75px auto 20px;
+            background-color: #eee;
+            background-image: url('C:/Users/A.PRAVEEN/.gemini/antigravity/brain/b366ca57-b293-48e3-9606-222c8d3e0a5e/media__1777787020323.jpg');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .profile-info {
+            padding: 0 30px 40px;
+        }
+
+        .profile-name {
+            font-size: 2rem;
+            color: var(--text-color);
+            margin-bottom: 5px;
+        }
+
+        .profile-role {
+            color: var(--primary-dark);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .profile-bio {
+            color: var(--text-light);
+            margin-bottom: 30px;
+            font-size: 1.05rem;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1ebe57;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-email {
+            background-color: #ea4335;
+            color: white;
+        }
+
+        .btn-email:hover {
+            background-color: #d33828;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(234, 67, 53, 0.3);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i> Back to Store
+        </a>
+    </header>
+
+    <main>
+        <div class="profile-card">
+            <div class="profile-header"></div>
+            <div class="profile-avatar"></div>
+            
+            <div class="profile-info">
+                <h1 class="profile-name">Praveen Yadav</h1>
+                <div class="profile-role">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    Freelance Web Developer
+                </div>
+                
+                <p class="profile-bio">
+                    Hello! I'm Praveen, a passionate web developer specializing in creating fast, modern, and user-friendly websites for local businesses. I built the e-commerce platform for Sri Gouthami Ladies Corner & General Store.
+                </p>
+
+                <div class="contact-links">
+                    <a href="https://wa.me/917981779432" class="contact-btn btn-whatsapp" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Contact Me
+                    </a>
+                    <a href="mailto:akulapraveenkumar19@gmail.com" class="contact-btn btn-email">
+                        <i class="fa-solid fa-envelope"></i> Email Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
